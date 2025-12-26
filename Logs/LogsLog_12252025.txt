@@ -1,0 +1,22 @@
+(12/25/2025 11:19:38 PM) ,\Bots\Bot_Demo\DataInjestion
+(12/25/2025 11:19:38 PM) ,\Bots\Bot_Demo\DataInjestion,Candidate Profile Opened
+(12/25/2025 11:54:00 PM) ,\Bots\Bot_Demo\DataInjestion,Read Config completed
+(12/25/2025 11:54:01 PM) ,\Bots\Bot_Demo\DataInjestion,Candidate Profile Opened
+(12/25/2025 11:54:02 PM) ,\Bots\Bot_Demo\DataInjestion,Name Extracted
+(12/25/2025 11:54:02 PM) ,\Bots\Bot_Demo\DataInjestion,Tittle Extracted
+(12/25/2025 11:54:02 PM) ,\Bots\Bot_Demo\DataInjestion,Cerification name Extracted
+(12/25/2025 11:55:13 PM) ,\Bots\Bot_Demo\DataInjestion,Read Config completed
+(12/25/2025 11:55:13 PM) ,\Bots\Bot_Demo\DataInjestion,Candidate Profile Opened
+(12/25/2025 11:55:15 PM) ,\Bots\Bot_Demo\DataInjestion,Name Extracted
+(12/25/2025 11:55:15 PM) ,\Bots\Bot_Demo\DataInjestion,Tittle Extracted
+(12/25/2025 11:55:15 PM) ,\Bots\Bot_Demo\DataInjestion,Cerification name Extracted
+(12/25/2025 11:58:27 PM) ,\Bots\Bot_Demo\DataInjestion,Read Config completed
+(12/25/2025 11:58:27 PM) ,\Bots\Bot_Demo\DataInjestion,Candidate Profile Opened
+(12/25/2025 11:58:28 PM) ,\Bots\Bot_Demo\DataInjestion,Name Extracted
+(12/25/2025 11:58:29 PM) ,\Bots\Bot_Demo\DataInjestion,Tittle Extracted
+(12/25/2025 11:58:29 PM) ,\Bots\Bot_Demo\DataInjestion,Cerification name Extracted
+(12/25/2025 11:59:25 PM) ,\Bots\Bot_Demo\DataInjestion,Read Config completed
+(12/25/2025 11:59:25 PM) ,\Bots\Bot_Demo\DataInjestion,Candidate Profile Opened
+(12/25/2025 11:59:26 PM) ,\Bots\Bot_Demo\DataInjestion,Name Extracted
+(12/25/2025 11:59:27 PM) ,\Bots\Bot_Demo\DataInjestion,Tittle Extracted
+(12/25/2025 11:59:27 PM) ,\Bots\Bot_Demo\DataInjestion,Cerification name Extracted

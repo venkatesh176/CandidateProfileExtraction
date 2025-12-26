@@ -1,0 +1,5 @@
+(12/26/2025 12:04:59 AM) ,\Bots\Bot_Demo\DataInjestion,Read Config completed
+(12/26/2025 12:05:10 AM) ,\Bots\Bot_Demo\DataInjestion,Candidate Profile Opened
+(12/26/2025 12:05:16 AM) ,\Bots\Bot_Demo\DataInjestion,Name Extracted
+(12/26/2025 12:05:16 AM) ,\Bots\Bot_Demo\DataInjestion,Tittle Extracted
+(12/26/2025 12:05:17 AM) ,\Bots\Bot_Demo\DataInjestion,Cerification name Extracted

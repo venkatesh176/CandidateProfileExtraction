@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Environment>
+    <DEV>
+        <InputFilePath>C:\Users\varis\RPA_Projects\CandidateProfileExtraction\Input\</InputFilePath>
+        <OutputFilePath>C:\Users\varis\RPA_Projects\CandidateProfileExtraction\Output</OutputFilePath>
+        <LogFilePath>C:\Users\varis\RPA_Projects\CandidateProfileExtraction\Logs</LogFilePath>
+        <ScreenshotFilePath>C:\Users\varis\RPA_Projects\CandidateProfileExtraction\Screenshots</ScreenshotFilePath>
+        <TemplateFilePath>C:\Users\varis\RPA_Projects\CandidateProfileExtraction\Templates</TemplateFilePath>
+        <CandidateURL>https://whenkey.online/</CandidateURL>
+        <FromEmail>venkatesh.kotte.ai@gmail.com</FromEmail>
+        <ToEmail>venkatesh.kotte.ai@gmail.com</ToEmail>
+
+    </DEV>
+</Environment>
